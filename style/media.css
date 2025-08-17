@@ -1,0 +1,162 @@
+@media(max-width: 1024px) {
+  #header{
+    z-index: 1;
+    height: 150vh;
+  }
+  .logo{
+    display: none;
+  }
+ #about{
+    background-color: transparent;
+  }
+  .col-1,.col-2{
+    flex-basis: 100%;
+  }
+  .col-2{
+    padding: 10px 100px;
+  }
+  .col-1 img{
+    width: 80%;
+  }
+  .contact-right, .contact-left{
+    flex-basis: 80%;
+  }
+  .services-list{
+    grid-template-columns: 100%;
+  }
+}
+/* ----------------for smaller screen--------- */
+@media (max-width: 1300px){
+  #header{
+    height: 200vh;
+  }
+} 
+@media (max-width: 600px) {
+    #header{
+      width: 100%;
+      height: 150vh;
+    }
+    #about{
+      margin-top: 00px;
+    }
+    .but, .logo{
+      display: none;
+    }
+    .profile-image{
+      animation-play-state: paused;
+      width: 90%;
+      margin-left: 10;
+      margin-top: 0px;
+      margin-right: 1805px;
+      position: relative;
+      top: 0px;
+    }
+    .header-text{
+      margin-top: 10px;
+      font-size: 15px;
+    }
+    .header-text .change-text, .header-text h1{
+      font-size: 25px;
+    }
+    .menu {
+      display: block;
+      fill: white;
+      position: fixed;
+      right: 80px;
+    }
+    .close-menu{
+      display: block;
+      fill: white;
+      position: absolute;
+      top: 25px;
+      left: 25px;
+      cursor: pointer;
+    }
+    nav #sidemenu{
+      background: hsla(120, 100%, 25%, 0.944);
+      position: fixed;
+      top: 0;
+      right: -250px;
+      width: 250px;
+      height: 115vh;
+      padding-top: 50px;
+      z-index: 2;
+      transition: 0.5s;
+    }
+    nav ul li{
+      display: block;
+      margin: 25px;
+    }
+    .col-1{
+    flex-basis: 100%;
+    margin-left: 25px;
+  }
+  .col-1 img{
+    width: 90%;
+  }
+  .col-2{
+    flex-basis: 100%;
+    margin: 20px;
+    padding: 10px 10px;
+  }
+  .sub-title{
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+  .sub-title ~ p{
+    font-size: 13px;
+  }
+  .tab-links{
+    font-size: 20px;
+  }
+  .tab-contents{
+    font-size: 18px;
+  }
+  #services{
+    padding: 30px 30px;
+  }
+  #portfolio{
+    padding: 30px 30px;
+  }
+  .row{
+    flex-direction: column;
+  }
+  .contact-left{
+  flex-basis: 80%;
+  }
+  .contact-right{
+    flex-basis: 80%;
+  }
+  input[type = "text"]{
+    width: 90%;
+  }
+  input[type = "email"]{
+    width: 90%;
+  }
+  .trouble{
+    width: 90%;
+  }
+}
+@media (max-width: 480px) {
+  #about{
+    margin-top: 10px;
+  }
+}
+@media (max-width: 390px) {
+  #header{
+    margin-top: 30px;
+  }
+  #about{
+    margin-top: 00px;
+  }
+}
+@media (max-width: 320px) {
+  #about{
+    margin-top: -190px;
+  }
+}
+@media (max-width: 300px) {
+  #about{
+    margin-top: 0px;
+  }
+}
