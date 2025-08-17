@@ -152,11 +152,12 @@
 }
 @media (max-width: 320px) {
   #about{
-    margin-top: -190px;
+    margin-top: 0px;
   }
 }
 @media (max-width: 300px) {
   #about{
     margin-top: 0px;
   }
+
 }
